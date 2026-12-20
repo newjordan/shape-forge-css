@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "A browser-based vector graphics editor with PNG auto-tracing, built with Paper.js, React, and TypeScript",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "Shape Forge Contributors",
   "repository": {
     "type": "git",
